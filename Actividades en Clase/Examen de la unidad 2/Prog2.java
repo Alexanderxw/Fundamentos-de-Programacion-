@@ -13,9 +13,9 @@ public class Prog2 {
 		}
 	}
 	public static void MostrarMenu(String opciones[]) {
-		System.out.println("====================================");
+		System.out.println("************************************");
 		System.out.println("TIENDA DE ABARROTES LA PEQUEÑA");
-		System.out.println("====================================");
+		System.out.println("************************************");
 		int i;
 		for (i = 0; i < opciones.length; i++) {
 			System.out.println((i + 1) + ". " + opciones[i]);
